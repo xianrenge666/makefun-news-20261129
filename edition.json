@@ -1,0 +1,45 @@
+{
+  "date": "2026-11-29",
+  "leads": [
+    {"id":"N-001","label":"SPAIN  /  PROVISIONAL COUNT","title":["Spain swings","to the right"],"deck":["PP leads. It has no coalition deal with far-right Vox."],"credit":"Interior Ministry via RTVE · AP","art":"spain"},
+    {"id":"N-002","label":"GAZA  /  CABINET DECISION","title":["Israel clears","Gaza force pilot"],"deck":["International Stabilization Force cleared", "for initial entry. No start date announced."],"credit":"Israel Foreign Ministry via AP","art":"gaza"},
+    {"id":"N-003","label":"ALASKA  /  PACIFIC","title":["M7.4 quake","off Alaska"],"deck":["Tsunami advisory lifted", "8 p.m. AKST · Aleutian Islands"],"credit":"USGS · National Tsunami Warning Center","art":"alaska","epicentre":[177.1494,51.7693]}
+  ],
+  "seats": {"total":350,"majority":176,"groups":[[132,"PP"],[52,"Vox"],[166,"Other seats"]]},
+  "focus": [
+    {"id":"N-004","label":"UKRAINE","title":["Kyiv open to", "front-line truce"],"deck":"Kyiv says Russia launched 140 drones overnight.","credit":"Al Jazeera · AP","art":"ukraine","detail":"140"},
+    {"id":"N-005","label":"ENERGY","title":["OPEC+ defers", "oil quota decision"],"deck":"Next decision in June 2027, or earlier if markets allow.","credit":"OPEC+ statement","art":"oil","detail":"JUN 2027"},
+    {"id":"N-039","label":"SPACEFLIGHT","title":["Shenzhou-23", "leaves Tiangong"],"deck":"First Pakistani in orbit heads back with two crewmates.","credit":"China space agency via Xinhua","art":"space"},
+    {"id":"N-006","label":"ECUADOR","title":["Quito mayor leads", "after flood-hit vote"],"deck":"Muñoz leads the count. Flooding moved some poll sites.","credit":"CNE via Primicias","art":"ecuador","detail":"QUITO"},
+    {"id":"N-009","label":"SUDAN","title":["Monitor reports", "14 or more killed"],"deck":"Monitor says two strikes killed civilians in West Kordofan.","credit":"Kordofan Observatory via AFP","art":"sudan","detail":"14+"},
+    {"id":"N-020","label":"PAKISTAN & SAUDI ARABIA","title":["Pakistan pledges", "troops to Saudi Arabia"],"deck":"Houthis threaten Saudi ports on the Red Sea.","credit":"AP · Reuters","art":"saudi"},
+    {"id":"N-040","label":"TAIWAN","title":["Taiwan finishes", "local vote count"],"deck":"KMT takes 11 of 22 mayor and county chief races; DPP 10.","credit":"Election commission via CNA · UDN","art":"taiwan","detail":[11,10,1]},
+    {"id":"N-008","label":"PERU","title":["Flooded Piura", "faces more rain"],"deck":"Civil defence reports flooding. Forecasters warn of more rain.","credit":"INDECI · Senamhi","art":"peru"},
+    {"id":"N-010","label":"SWITZERLAND","title":["Swiss vote eases", "arms export rules"],"deck":"Voters back looser rules for sales to partner states.","credit":"Swissinfo · SECO","art":"swiss","detail":54.3},
+    {"id":"N-041","label":"GREECE","title":["190 rescued off", "Crete on Sunday"],"deck":"Coast guard says three migrant boats were found offshore.","credit":"Coast guard via Al Jazeera","art":"crete","detail":"3 BOATS"}
+  ],
+  "briefs": [
+    {"id":"N-043","region":"north","title":"Calif. warned of aftershocks","deck":"Sunday update after Saturday’s quake · AP","place":"Manhattan Beach offshore","point":[-118.53,33.90]},
+    {"id":"N-015","region":"latin","title":"Bukele presses Haiti gangs","deck":"Seeks 4 missing technicians · AJ","place":"Haiti, country reference","point":[-72.7,19.0]},
+    {"id":"N-024","region":"latin","title":"Chile coach crash kills two","deck":"Near Hornitos · Cooperativa","place":"Hornitos, approximate","point":[-70.28,-22.91]},
+    {"id":"N-019","region":"europe","title":"UK warns of more cyberattacks","deck":"Benefits portals still down · Guardian","place":"United Kingdom, country reference","point":[-2.5,54.1],"offset":[-25,-15]},
+    {"id":"N-042","region":"europe","title":"Albania protests flare again","deck":"Tirana rally demands PM resign · Reuters","place":"Tirana","point":[19.82,41.33],"offset":[-10,-27]},
+    {"id":"N-044","region":"africa","title":"Guinea holds first regional vote","deck":"Local councillors elect reps · Guinee7","place":"Guinea, country reference","point":[-10.7,10.5]},
+    {"id":"N-028","region":"africa","title":"S. Sudan opens nominations","deck":"For February vote · Juba Global","place":"South Sudan, country reference","point":[30.0,7.0]},
+    {"id":"N-017","region":"mideast","title":"Israel unity talks end without deal","deck":"Netanyahu and Eisenkot meet · AP","place":"Israel, approximate country reference for domestic talks","point":[34.85,31.6],"offset":[-13,-19]},
+    {"id":"N-013","region":"mideast","title":"Iran’s rial hits another low","deck":"Exchange shops: $1 buys 3m rials · AP","place":"Iran, country reference","point":[53.0,33.0],"offset":[-2,-26]},
+    {"id":"N-032","region":"mideast","title":"U.S. says it struck sea drone","deck":"Strait of Hormuz · CENTCOM","place":"Strait of Hormuz, waterway reference","point":[56.3,26.55],"offset":[10,18]},
+    {"id":"N-018","region":"mideast","title":"Antonelli wins Qatar Grand Prix","deck":"Mercedes takes 57-lap race · F1","place":"Lusail circuit","point":[51.45,25.49],"offset":[-10,43]},
+    {"id":"N-011","region":"asia","title":"Pakistan mine workers attacked","deck":"Officials say 11 killed in Kohlu · AP","place":"Kohlu district, approximate","point":[69.25,29.9],"offset":[15,8]},
+    {"id":"N-007","region":"asia","title":"Beijing responds to Taiwan vote","deck":"Reiterates its unification claim · TAO","place":"Beijing, issuing authority","point":[116.41,39.90],"offset":[-10,-13]},
+    {"id":"N-025","region":"asia","title":"Thailand warns of flash floods","deck":"More heavy rain in the south · TMD","place":"Southern Thailand, regional reference","point":[99.2,8.7]},
+    {"id":"N-045","region":"asia","title":"Myanmar confirms Magway strike","deck":"State TV acknowledges Thursday raid · AP","place":"Sinbaungwe Township, Magway, approximate","point":[95.36,19.62],"offset":[13,-9]},
+    {"id":"N-030","region":"oceania","title":"Australia honours 4 Bondi heroes","deck":"Bravery awards announced · PMO","place":"Bondi, event reference","point":[151.27,-33.89],"offset":[10,-18]},
+    {"id":"N-026","region":"oceania","title":"NZ lead India by 243 runs","deck":"Day 3 of Test in Christchurch · ICC","place":"Christchurch","point":[172.64,-43.53],"offset":[-2,13]},
+    {"id":"N-012","region":"north","title":"Storms threaten U.S. travel","deck":"Weather risk on holiday weekend · AP","place":"Multiple U.S. regions","point":null},
+    {"id":"N-031","region":"north","title":"Hunger Games tops box office","deck":"U.S./Canada est. $56.8m · AP","place":"United States and Canada market","point":null},
+    {"id":"N-029","region":"asia","title":"Kim to visit China, date unknown","deck":"State media via AP · U.S. Sunday report","place":"North Korea–China, no visit location given","point":null},
+    {"id":"N-021","region":"global","title":"SpaceX disputes Starlink claim","deck":"Rejects report of Iranian use · Reuters","place":"International claim and response","point":null},
+    {"id":"N-022","region":"global","title":"UN renews two-state appeal","deck":"Guterres marks solidarity day · UN","place":"International statement","point":null}
+  ]
+}
